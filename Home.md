@@ -1,8 +1,8 @@
-# BCrypt.NET
+``# BCrypt.NET
 BCrypt.NET is a Universal Encryption utility implementing the Blowfish. It works on various platforms like Desktop Application, ASP.NET Application, Windows Universal Application for Windows Store, Phone and Windows IoT Core.
 # How to use it
 Add reference to your code like this
-using Sozasoft.BCrypt;
+`using Sozasoft.BCrypt;`
 
 To hash a password for the first time, call the HashPassword() method with a random salt, like this:
 
