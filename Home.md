@@ -20,6 +20,7 @@ To check whether a plaintext password matches one that has been hashed previousl
 `}`
 
 The `GenerateSalt()` method takes an optional integer parameter that determines the computational complexity of the hashing:
+
 `string SaltStrong30 = global::BCrypt.Net.BCrypt.GenerateSalt(30);`
 `string SaltStrong31 = global::BCrypt.Net.BCrypt.GenerateSalt(31);`
 
