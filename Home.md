@@ -1,9 +1,11 @@
 # BCrypt.NET
-BCrypt.NET is a Universal Encryption utility implementing the Blowfish. It works on various platforms like Desktop Application, ASP.NET Application, Windows Universal Application for Windows Store, Phone and Windows IoT Core.
+BCrypt.Net is a Universal Encryption(Blowfish) utility for Windows, Universal Windows Application, Windows IoT Core, Store Application, Phone, Asp.Net Web Application and Xamarin.
+
 # How to use it
 Add reference to your code like this.
-`using BCrypt.Net;'
-'using BCrypt = BCrypt.Net.BCrypt;`
+
+`using BCrypt.Net;`
+`using BCrypt = BCrypt.Net.BCrypt;`
 
 To hash a password for the first time, call the `HashPassword()` method with a random salt, like this:
 
